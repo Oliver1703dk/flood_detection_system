@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus
+type: software
+authors:
+- family-names: Larsen
+  given-names: Oliver Aleksander
+  orcid: https://orcid.org/0009-0003-6944-2560
+- family-names: Moghaddam
+  given-names: Mahyar T.
+  orcid: https://orcid.org/0000-0001-5028-7546
+repository-code: https://github.com/Oliver1703dk/flood_detection_system
+license: MIT
+keywords:
+- edge computing
+- FSM orchestration
+- model tiering
+- multi-model consensus
+- sensor fusion
+url: https://oalarsen.com/papers/flood-detection/
+preferred-citation:
+  type: conference-paper
+  title: Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus
+  authors:
+  - family-names: Larsen
+    given-names: Oliver Aleksander
+    orcid: https://orcid.org/0009-0003-6944-2560
+  - family-names: Moghaddam
+    given-names: Mahyar T.
+    orcid: https://orcid.org/0000-0001-5028-7546
+  year: 2026
+  collection-title: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)
+  publisher:
+    name: IEEE
+  start: 45
+  end: 52
+  doi: 10.1109/icsa-c68850.2026.00016
+  url: https://oalarsen.com/papers/flood-detection/
+  identifiers:
+  - type: url
+    value: https://arxiv.org/abs/2604.03308
+    description: arXiv
